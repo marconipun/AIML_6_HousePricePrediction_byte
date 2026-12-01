@@ -1,0 +1,5 @@
+Training records: 16512
+Testing records: 4128
+MAE: $53,320.01
+RMSE: $74,558.14
+R2 Score: 0.5758
